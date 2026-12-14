@@ -10,9 +10,9 @@ export const site = {
   positioning: "AI security and identity for small and mid-sized businesses",
   tagline: "Turn on AI without opening the vault.",
 
-  // BOOKINGS_URL: "Bookings with me" page, live Dec 7, 2026.
+  // BOOKINGS_URL: Byrd Cloud Solutions booking page (from Gary, Dec 14, 2026).
   bookingsUrl:
-    "https://bookings.cloud.microsoft/bookwithme/user/639dcf74b3ed430a9fa9bbec26505165@byrdcloud.io?anonymous&ismsaljsauthenabled",
+    "https://bookings.cloud.microsoft/book/ByrdCloudSolutions@byrdcloud.io/",
 
   email: "gary@byrdcloud.io",
 
