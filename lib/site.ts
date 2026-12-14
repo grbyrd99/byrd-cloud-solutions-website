@@ -15,7 +15,7 @@ export const site = {
 
   email: "gary@byrdcloud.io",
 
-  // PHONE: Google Voice line. Confirm before launch.
+  // PHONE: Google Voice line. Confirmed by Gary, Dec 14, 2026: call or text.
   phone: { display: "(314) 400-8065", tel: "+13144008065" },
 
   location: "St. Louis, MO",
