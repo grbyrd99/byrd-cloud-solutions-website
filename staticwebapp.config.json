@@ -1,14 +1,21 @@
 {
+  "trailingSlash": "auto",
   "routes": [
     {
-      "route": "/safe-start",
-      "redirect": "https://bookings.cloud.microsoft/bookwithme/user/639dcf74b3ed430a9fa9bbec26505165@byrdcloud.io?anonymous&ismsaljsauthenabled",
-      "statusCode": 302
+      "route": "/copilot",
+      "redirect": "/safe-start/",
+      "statusCode": 301
+    },
+    {
+      "route": "/copilot/",
+      "redirect": "/safe-start/",
+      "statusCode": 301
     }
   ],
-  "navigationFallback": {
-    "rewrite": "/index.html",
-    "exclude": ["/_next/*", "/images/*", "/*.{css,scss,js,png,jpg,gif,ico,svg}"]
+  "responseOverrides": {
+    "404": {
+      "rewrite": "/404.html"
+    }
   },
   "mimeTypes": {
     ".json": "text/json"

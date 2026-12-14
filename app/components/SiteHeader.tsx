@@ -16,7 +16,8 @@ const navItems = [
 ];
 
 export default function SiteHeader() {
-  const pathname = usePathname();
+  // With trailingSlash on, paths may end in "/": compare without it.
+  const pathname = usePathname().replace(/(.)\/+$/, "$1");
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
