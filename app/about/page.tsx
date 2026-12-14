@@ -35,14 +35,13 @@ export default function About() {
       </section>
 
       <section className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 sm:py-20 md:grid-cols-[16rem_1fr]">
-        {/* HEADSHOT: set site.headshot in lib/site.ts when the photo arrives. */}
         {site.headshot ? (
           <Image
             src={site.headshot}
             alt="Gary Byrd"
-            width={512}
-            height={640}
-            className="aspect-[4/5] w-48 rounded-2xl object-cover md:w-full"
+            width={240}
+            height={240}
+            className="aspect-square w-48 rounded-2xl object-cover md:w-60"
           />
         ) : (
           <div

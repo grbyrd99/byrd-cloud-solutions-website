@@ -23,17 +23,16 @@ export const site = {
   // Wording from Gary, Dec 14, 2026 (replaces "site visits on request").
   serviceArea: "Remote delivery. In-person meetings available in the St. Louis area.",
 
-  // LINKEDIN_URL: the brief's value ("https://linkedinl") is incomplete.
-  // LinkedIn links stay hidden until this is a full profile URL.
-  linkedinUrl: null as string | null,
+  // From Gary, Dec 14, 2026. Set to null to hide the LinkedIn links.
+  linkedinUrl: "https://www.linkedin.com/in/garybyrdcloud" as string | null,
 
   // FLYER_PDF: exported Safe Start flyer, e.g. "/copilot-safe-start.pdf".
   // The download link stays hidden until this is set.
   // Published Dec 14, 2026: the page shows the same launch pricing as the flyer.
   flyerPdf: "/copilot-safe-start.pdf" as string | null,
 
-  // HEADSHOT: photo to come, e.g. "/gary-byrd.jpg". Hidden until set.
-  headshot: null as string | null,
+  // Headshot from Gary, Dec 14, 2026 (240x240; swap in a larger original if one turns up).
+  headshot: "/gary-byrd.jpg" as string | null,
 
   // PRICE_MODE for /safe-start: "A" all tiers, "B" starting at, "C" no prices.
   priceMode: "A" as PriceMode,
