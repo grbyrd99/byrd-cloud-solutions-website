@@ -8,6 +8,7 @@ export default function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3">
         <div>
           <p className="text-lg font-semibold text-white">{site.legalName}</p>
+          <p className="mt-1 font-medium text-accent-soft">{site.tagline}</p>
           <p className="mt-2 text-sm leading-6">
             AI security and identity for small and mid-sized businesses.
           </p>

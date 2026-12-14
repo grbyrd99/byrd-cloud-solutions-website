@@ -8,6 +8,7 @@ export const site = {
   legalName: "Byrd Cloud Solutions, LLC",
   url: "https://www.byrdcloud.io",
   positioning: "AI security and identity for small and mid-sized businesses",
+  tagline: "Turn on AI without opening the vault.",
 
   // BOOKINGS_URL: "Bookings with me" page, live Dec 7, 2026.
   bookingsUrl:

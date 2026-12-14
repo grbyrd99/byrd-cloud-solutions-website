@@ -31,7 +31,7 @@ export const metadata = pageMetadata({
 
 const trust = [
   { icon: ShieldCheck, label: "CISSP" },
-  { icon: BadgeCheck, label: "Microsoft Azure Administrator" },
+  { icon: BadgeCheck, label: "Azure Administrator (AZ-104)" },
   { icon: History, label: "20-plus years in IT" },
   { icon: Medal, label: "US Army veteran" },
   { icon: MapPin, label: "St. Louis, MO" },
@@ -88,6 +88,7 @@ export default function Home() {
           <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight sm:text-5xl">
             Turn on AI without exposing your files.
           </h1>
+          <p className="mt-3 text-xl font-semibold text-accent-soft sm:text-2xl">{site.tagline}</p>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-200">
             Copilot and other AI tools answer from everything a user can open. Byrd Cloud
             Solutions checks who — and what — can reach your data, fixes the gaps, and gets
