@@ -69,7 +69,7 @@ const audiences = [
   { icon: Stethoscope, label: "Medical and benefits offices" },
   { icon: Calculator, label: "Accounting firms" },
   { icon: Scale, label: "Law firms" },
-  { icon: Building2, label: "Other small and mid-sized businesses on Microsoft 365" },
+  { icon: Building2, label: "Other Microsoft 365 businesses" },
 ];
 
 export default function Home() {
@@ -178,9 +178,10 @@ export default function Home() {
       {/* Who it's for */}
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6 sm:pb-20">
         <h2 className="text-3xl font-bold text-navy-800">Who it&apos;s for</h2>
-        <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">
-          Medical and benefits offices, accounting and law firms, and other small and
-          mid-sized businesses that hold client data on Microsoft 365.
+        <p className="mt-4 max-w-3xl text-pretty text-lg leading-8 text-slate-600">
+          For firms of about 10 to 250 users on Microsoft 365 Business plans: medical and
+          benefits offices, accounting and law firms, and other small and mid-sized businesses
+          that hold client data.
         </p>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {audiences.map(({ icon: Icon, label }) => (
