@@ -1,5 +1,7 @@
 import Image from "next/image";
-import ContactForm from "./ContactForm";
+
+const BOOKINGS_URL =
+  "https://bookings.cloud.microsoft/bookwithme/user/639dcf74b3ed430a9fa9bbec26505165@byrdcloud.io?anonymous&ismsaljsauthenabled";
 
 const services = [
   {
@@ -159,7 +161,22 @@ export default function Home() {
           <p className="text-gray-600 mb-10">
             Ready to move to the cloud or optimize what you already have? Let&apos;s talk.
           </p>
-          <ContactForm />
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+            <a
+              href={BOOKINGS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#1b3a6b] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#244a85] transition-colors"
+            >
+              Book a call<span className="sr-only"> (opens in a new tab)</span>
+            </a>
+            <a
+              href="mailto:gary@byrdcloud.io"
+              className="text-[#1b3a6b] font-semibold underline underline-offset-4 hover:no-underline"
+            >
+              gary@byrdcloud.io
+            </a>
+          </div>
         </div>
       </section>
 
