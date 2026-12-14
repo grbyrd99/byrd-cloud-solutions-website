@@ -8,7 +8,7 @@ export default function PriceBlock() {
     case "A":
       return (
         <>
-          <p className="text-lg font-semibold text-navy-800">Fixed fee</p>
+          <p className="text-lg font-semibold text-navy-800">Launch pricing</p>
           <dl className="mt-4 divide-y divide-slate-200 border-y border-slate-200">
             {priceTiers.map((tier) => (
               <div key={tier.users} className="flex items-baseline justify-between gap-4 py-3">

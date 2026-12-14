@@ -60,9 +60,9 @@ export const timeline = [
 // Draft prices (brief section 8). Which ones show is set by site.priceMode.
 export const priceTiers = [
   { users: "Up to 25 users", price: "$3,500" },
-  { users: "26 to 75 users", price: "$5,000" },
-  { users: "76 to 150 users", price: "$7,000" },
-  { users: "151 to 250 users", price: "Call for a quote" },
+  { users: "26\u201375 users", price: "$5,000" },
+  { users: "76\u2013150 users", price: "$7,000" },
+  { users: "151\u2013250 users", price: "Call for a quote" },
 ];
 export const paymentTerms = "Half at kickoff, half at readout.";
 
