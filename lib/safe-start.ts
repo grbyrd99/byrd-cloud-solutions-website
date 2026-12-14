@@ -82,8 +82,7 @@ export const notIncluded =
   "License sales, cleanup of every file, and compliance sign-off such as HIPAA or SOC 2.";
 
 // FAQ answers draw on the flyer, the brief and Gary's Safe Start plan.
-// `confirm: true` marks an answer Gary still has to confirm before launch.
-export const faqs: { q: string; a: string; link?: { href: string; text: string }; confirm?: boolean }[] = [
+export const faqs: { q: string; a: string; link?: { href: string; text: string } }[] = [
   {
     q: "Do I need Copilot licenses first?",
     a: "No. Safe Start works whether you’re still weighing Copilot or already bought a few seats. The pilot runs Copilot for five to ten users, and you buy those licenses directly or through your reseller.",
@@ -98,9 +97,8 @@ export const faqs: { q: string; a: string; link?: { href: string; text: string }
     link: { href: "/services#ai-use-policy", text: "the AI use policy and quick check" },
   },
   {
-    // TODO(confirm before launch): the brief marks this answer "to confirm".
+    // Wording from Gary, Dec 14, 2026. Don't mention a Gemini review or a date.
     q: "Do you work with Google Workspace?",
-    a: "Copilot Safe Start is built for Microsoft 365. The same review for Gemini business plans, which run on Google Workspace, is planned for later in 2027.",
-    confirm: true,
+    a: "Safe Start is built for Microsoft 365. If you’re on Google Workspace, book a call and we’ll talk through options.",
   },
 ];

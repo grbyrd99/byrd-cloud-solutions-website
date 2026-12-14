@@ -27,6 +27,8 @@ export const site = {
 
   // FLYER_PDF: exported Safe Start flyer, e.g. "/copilot-safe-start.pdf".
   // The download link stays hidden until this is set.
+  // Keep it hidden (Gary, Dec 14, 2026): the flyer lists every price tier,
+  // the page shows "starting at", and the full price sheet goes out after a call.
   flyerPdf: null as string | null,
 
   // HEADSHOT: photo to come, e.g. "/gary-byrd.jpg". Hidden until set.
