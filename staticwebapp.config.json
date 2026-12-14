@@ -1,4 +1,11 @@
 {
+  "routes": [
+    {
+      "route": "/safe-start",
+      "redirect": "https://bookings.cloud.microsoft/bookwithme/user/639dcf74b3ed430a9fa9bbec26505165@byrdcloud.io?anonymous&ismsaljsauthenabled",
+      "statusCode": 302
+    }
+  ],
   "navigationFallback": {
     "rewrite": "/index.html",
     "exclude": ["/_next/*", "/images/*", "/*.{css,scss,js,png,jpg,gif,ico,svg}"]
