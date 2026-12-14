@@ -19,7 +19,8 @@ export const site = {
   phone: { display: "(314) 400-8065", tel: "+13144008065" },
 
   location: "St. Louis, MO",
-  serviceArea: "Remote, with St. Louis site visits on request.",
+  // Wording from Gary, Dec 14, 2026 (replaces "site visits on request").
+  serviceArea: "Remote delivery. In-person meetings available in the St. Louis area.",
 
   // LINKEDIN_URL: the brief's value ("https://linkedinl") is incomplete.
   // LinkedIn links stay hidden until this is a full profile URL.
