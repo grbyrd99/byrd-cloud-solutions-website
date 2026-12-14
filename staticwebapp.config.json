@@ -2,7 +2,7 @@
   "routes": [
     {
       "route": "/safe-start",
-      "redirect": "https://bookings.cloud.microsoft/bookwithme/user/639dcf74b3ed430a9fa9bbec26505165@byrdcloud.io?anonymous&ismsaljsauthenabled",
+      "redirect": "https://bookings.cloud.microsoft/book/ByrdCloudSolutions@byrdcloud.io/",
       "statusCode": 302
     }
   ],

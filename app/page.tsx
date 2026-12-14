@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const BOOKINGS_URL =
-  "https://bookings.cloud.microsoft/bookwithme/user/639dcf74b3ed430a9fa9bbec26505165@byrdcloud.io?anonymous&ismsaljsauthenabled";
+  "https://bookings.cloud.microsoft/book/ByrdCloudSolutions@byrdcloud.io/";
 
 const services = [
   {
