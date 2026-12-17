@@ -11,6 +11,7 @@ import { btnPrimary } from "@/lib/ui";
 const navItems = [
   { href: "/services", label: "Services" },
   { href: "/safe-start", label: "Copilot Safe Start" },
+  { href: "/writing", label: "Writing" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
@@ -56,7 +57,7 @@ export default function SiteHeader() {
           />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-7 md:flex">
+        <nav aria-label="Main" className="hidden items-center gap-5 whitespace-nowrap md:flex lg:gap-7">
           {navItems.map((item) => (
             <Link
               key={item.href}
