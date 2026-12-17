@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Palette taken from the logo (ByrdCloudLI-clr.png). */
+/* Navy and teal taken from the logo (ByrdCloudLI-clr.png). */
 @theme {
   --color-navy-950: #0b1f3a;
   --color-navy-900: #0d2445;
@@ -10,7 +10,12 @@
   --color-accent: #5bb8b4; /* logo teal; buttons and highlights */
   --color-accent-soft: #8fd3cf;
   --color-accent-strong: #1f6f6b; /* teal dark enough for text on white */
-  --color-mist: #f3f7fb;
+  --color-mist: #f2f4f7; /* background gray for light sections */
+  /* "Secure navy" palette, Dec 17, 2026. Amber and teal always carry navy
+     text, never white. */
+  --color-amber: #f5a524; /* primary buttons and main calls to action */
+  --color-amber-soft: #f8bb55; /* primary button hover */
+  --color-steel: #2e5c8a; /* optional secondary blue; white text passes AA */
 }
 
 @theme inline {
