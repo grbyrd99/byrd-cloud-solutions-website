@@ -5,6 +5,7 @@ date: 2026-12-16
 summary: "Copilot blended two products into one confident wrong answer. Here's why that matters at the office."
 topic: AI Security & Governance
 featured: true
+image: /images/field-notes/ai-sold-me-glasses.svg
 ---
 
 ## The glasses

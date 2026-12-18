@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDate, getFeaturedArticles } from "@/lib/writing";
@@ -36,6 +37,15 @@ export default function Writing() {
                   key={a.slug}
                   className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200 sm:p-8"
                 >
+                  {a.image && (
+                    <Image
+                      src={a.image.src}
+                      alt={a.image.alt}
+                      width={a.image.width}
+                      height={a.image.height}
+                      className="mb-5 h-auto w-full rounded-xl"
+                    />
+                  )}
                   <h2 className="text-xl font-semibold text-navy-800">
                     <Link
                       href={`/writing/${a.slug}`}

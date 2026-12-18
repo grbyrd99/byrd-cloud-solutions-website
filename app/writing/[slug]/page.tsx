@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import Markdown, { type Components } from "react-markdown";
 import BookCallLink from "../../components/BookCallLink";
@@ -75,6 +76,16 @@ export default async function ArticlePage({ params }: Props) {
       </header>
 
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+        {article.image && (
+          <Image
+            src={article.image.src}
+            alt={article.image.alt}
+            width={article.image.width}
+            height={article.image.height}
+            preload
+            className="mb-10 h-auto w-full max-w-3xl rounded-2xl"
+          />
+        )}
         <div className="max-w-3xl space-y-5 text-lg leading-8 text-slate-700">
           <Markdown components={components}>{article.body}</Markdown>
         </div>

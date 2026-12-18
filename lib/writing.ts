@@ -13,10 +13,49 @@ export type Article = {
   summary: string;
   topic: string;
   featured: boolean;
+  image: ArticleImage | null; // optional "image" in front matter
   body: string;
 };
 
+export type ArticleImage = {
+  src: string; // path under public/, e.g. /images/field-notes/x.svg
+  alt: string; // the SVG's aria-label
+  width: number;
+  height: number;
+};
+
 const dir = path.join(process.cwd(), "content", "writing");
+const publicDir = path.join(process.cwd(), "public");
+
+// The image must be an SVG in public/ whose <svg> tag has an aria-label;
+// that label becomes the alt text wherever the image appears.
+function readImage(src: string, fail: (problem: string) => never): ArticleImage {
+  if (!/^\/[A-Za-z0-9._\/-]+\.svg$/.test(src) || src.includes("..")) {
+    fail('"image" must be a path to an .svg file in public, like /images/field-notes/x.svg');
+  }
+  const file = path.join(publicDir, src);
+  if (!fs.existsSync(file)) fail(`"image" file not found: public${src}`);
+
+  const svgTag = fs.readFileSync(file, "utf8").match(/<svg\b[^>]*>/)?.[0] ?? "";
+  const attr = (name: string) =>
+    svgTag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1]?.trim() ?? "";
+
+  const alt = attr("aria-label")
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&");
+  if (!alt) fail(`public${src} needs an aria-label on its <svg> tag (used as alt text)`);
+
+  // Size from width/height, else from the viewBox, so the page doesn't jump.
+  const box = attr("viewBox").split(/[\s,]+/).map(Number);
+  const width = Number(attr("width")) || box[2] || 1200;
+  const height = Number(attr("height")) || box[3] || 630;
+
+  return { src, alt, width, height };
+}
+
 const maxFeatured = 3;
 
 // Mistakes in front matter stop the build and name the file, so a bad article
@@ -58,6 +97,7 @@ function readArticle(file: string): Article {
     summary: text("summary"),
     topic: text("topic"),
     featured: data.featured,
+    image: data.image === undefined || data.image === null ? null : readImage(text("image"), fail),
     body: content,
   };
 }
