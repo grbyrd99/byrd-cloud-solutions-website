@@ -5,7 +5,7 @@ import Markdown, { type Components } from "react-markdown";
 import BookCallLink from "../../components/BookCallLink";
 import { pageMetadata } from "@/lib/metadata";
 import { btnPrimary } from "@/lib/ui";
-import { formatDate, getArticles } from "@/lib/writing";
+import { displayTitle, formatDate, getArticles } from "@/lib/writing";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -67,7 +67,7 @@ export default async function ArticlePage({ params }: Props) {
         <div className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
           <p className="font-medium text-accent-soft">{article.topic}</p>
           <h1 className="mt-3 max-w-4xl text-balance text-4xl font-bold leading-tight sm:text-5xl">
-            {article.title}
+            {displayTitle(article.title)}
           </h1>
           <p className="mt-5 text-slate-200">
             <time dateTime={article.date}>{formatDate(article.date)}</time>

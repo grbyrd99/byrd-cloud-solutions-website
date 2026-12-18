@@ -124,6 +124,12 @@ export function getFeaturedArticles(): Article[] {
     .slice(0, maxFeatured);
 }
 
+// For headings: a non-breaking space before each em dash, so a line never
+// starts with "—" (the dash stays at the end of the line above).
+export function displayTitle(title: string): string {
+  return title.replace(/\s+—/g, "\u00a0—");
+}
+
 // UTC, so the date never shifts a day with the build machine's time zone.
 export function formatDate(date: string): string {
   return new Date(`${date}T00:00:00Z`).toLocaleDateString("en-US", {

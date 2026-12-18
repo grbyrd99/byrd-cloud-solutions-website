@@ -1,16 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
-import { formatDate, getFeaturedArticles } from "@/lib/writing";
+import { displayTitle, formatDate, getFeaturedArticles } from "@/lib/writing";
 
 export const metadata = pageMetadata({
-  title: "Writing",
+  title: "Field Notes",
   description:
     "Articles by Gary Byrd, CISSP, on using AI tools like Microsoft Copilot safely at work.",
   path: "/writing",
 });
 
-export default function Writing() {
+export default function FieldNotes() {
   const articles = getFeaturedArticles();
 
   return (
@@ -21,7 +21,7 @@ export default function Writing() {
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(91,184,180,0.28),transparent_60%)]"
         />
         <div className="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-          <h1 className="text-4xl font-bold leading-tight sm:text-5xl">Writing</h1>
+          <h1 className="text-4xl font-bold leading-tight sm:text-5xl">Field Notes</h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
             Using AI tools like Microsoft Copilot safely at work.
           </p>
@@ -51,7 +51,7 @@ export default function Writing() {
                       href={`/writing/${a.slug}`}
                       className="underline decoration-accent decoration-2 underline-offset-4 hover:no-underline"
                     >
-                      {a.title}
+                      {displayTitle(a.title)}
                     </Link>
                   </h2>
                   <p className="mt-2 text-sm text-slate-600">

@@ -49,7 +49,7 @@ export default function SiteFooter() {
           <ul className="mt-3 space-y-2 text-sm">
             <li><Link href="/services" className="hover:text-white">Services</Link></li>
             <li><Link href="/safe-start" className="hover:text-white">Copilot Safe Start</Link></li>
-            <li><Link href="/writing" className="hover:text-white">Writing</Link></li>
+            <li><Link href="/writing" className="hover:text-white">Field Notes</Link></li>
             <li><Link href="/about" className="hover:text-white">About</Link></li>
             <li><Link href="/contact" className="hover:text-white">Contact</Link></li>
           </ul>
