@@ -1,0 +1,4 @@
+Contact: mailto:gary@byrdcloud.io
+Expires: 2027-12-14T00:00:00Z
+Preferred-Languages: en
+Canonical: https://www.byrdcloud.io/.well-known/security.txt
